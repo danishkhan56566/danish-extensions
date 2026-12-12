@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Threadline privacy policy</title>
+    <meta name="description" content="What Threadline reads, where it is kept, and what ever leaves your computer." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="brand" href="./"><img src="img/icon.svg" alt="" width="30" height="30" />Threadline</a>
+      <nav aria-label="Main">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16" /><path d="M4 12h16" /><path d="M4 17h16" /></svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="./#features">Features</a>
+          <a href="./#free">Free</a>
+          <a href="guide.html">Guide</a>
+        </div>
+        <a class="btn primary" href="https://chromewebstore.google.com/search/Threadline">Add to Chrome</a>
+      </nav>
+    </header>
+
+    <main id="main" class="wrap doc-layout">
+      <nav class="toc" aria-label="On this page">
+        <p class="caps">On this page</p>
+        <ol>
+          <li><a href="#reads">What it reads</a></li>
+          <li><a href="#kept">Where it is kept</a></li>
+          <li><a href="#leaves">What leaves your computer</a></li>
+          <li><a href="#never">What we never do</a></li>
+          <li><a href="#permissions">Permissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+
+      <article class="prose">
+        <span class="eyebrow">Privacy</span>
+        <h1>Privacy policy</h1>
+        <p class="meta">Last updated 12 December 2026.</p>
+        <p class="lead">
+          Threadline is a Chrome extension that organises your chats on AI sites with folders, pins, tags, starred answers
+          and search. It is built so that your chats stay in your browser. Threadline is free during early access, and during early access it has no server of its own. Sync, if you leave it on, uses your own Chrome sync, as described below.
+        </p>
+
+        <h2 id="reads">What Threadline reads on AI sites</h2>
+        <ul>
+          <li>The titles and addresses of chats listed in the sidebar of the 15 supported AI sites.</li>
+          <li>The text of a chat you open, so you can search it later. You can turn this off in Settings.</li>
+          <li>The text of an AI reply you star, when you click its star.</li>
+          <li>Nothing in incognito windows: the extension does not run there.</li>
+          <li>Nothing on any other website.</li>
+        </ul>
+
+        <h2 id="kept">Where it is kept</h2>
+        <ul>
+          <li>Everything above is stored in Chrome's extension storage and IndexedDB on your computer.</li>
+          <li>There is no Threadline account and no server that receives your chats.</li>
+          <li>Settings has a button to clear the saved chat text. Removing the extension deletes everything it stored.</li>
+          <li>A backup you download is a file on your computer. We never see it.</li>
+        </ul>
+
+        <h2 id="leaves">What leaves your computer</h2>
+        <ul>
+          <li>
+            <strong>Nothing goes to Threadline.</strong> During early access the extension does not contact any Threadline
+            server at all: there are no license checks, no downloads of site fixes and no accounts. Fixes for AI sites that
+            change their layout arrive as normal extension updates through the Chrome Web Store.
+          </li>
+          <li>
+            <strong>Sync.</strong> With sync on (it is on by default, and you can turn it off in Settings), your folders, the
+            titles and addresses of chats you filed, pinned, tagged or archived, and your starred answers (up to their first
+            1,500 characters) are stored in Chrome sync. Google carries them between browsers signed in to your account, under
+            Google's own privacy policy. You can limit sync to pins and folders only. The saved text of your chats never
+            syncs, and nothing passes through our servers.
+          </li>
+          <li>
+            <strong>The AI sites themselves.</strong> Threadline runs inside pages you already have open. It does not make
+            its own requests to the AI sites or send them anything.
+          </li>
+        </ul>
+        <p>
+          If paid features are added later, this policy will be updated before anything new is sent anywhere, and the
+          change will be described here.
+        </p>
+
+        <h2 id="never">What we never do</h2>
+        <ul>
+          <li>No analytics, no tracking pixels, no advertising.</li>
+          <li>No selling or sharing of data, and no use of your data for anything except the features above.</li>
+          <li>No AI calls: Threadline never sends your chats to any AI.</li>
+          <li>No remote code: everything the extension runs ships in the package Chrome reviews.</li>
+          <li>No changes on the AI sites: Threadline never deletes or edits anything there.</li>
+        </ul>
+
+        <h2 id="permissions">Permissions</h2>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Permissions">
+          <table>
+            <thead>
+              <tr><th scope="col">Permission</th><th scope="col">Why</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Storage</td><td>Keeps your folders, tags, stars and settings on your computer, and in Chrome sync if sync is on.</td></tr>
+              <tr><td>Unlimited storage</td><td>Lets the search index of chat text grow past Chrome's default size limit, on your computer only.</td></tr>
+              <tr><td>Context menus</td><td>Adds Move to folder and Pin when you right-click a chat in an AI's sidebar.</td></tr>
+              <tr><td>Access to the 15 AI sites</td><td>Reads the chat list and the chats you open, and shows the folders panel, stars and search there.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="contact">Contact</h2>
+        <p>Questions or requests: <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>.</p>
+      </article>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <a class="brand" href="./"><img src="img/icon.svg" alt="" width="24" height="24" />Threadline</a>
+        <span>Folders and search for your AI chats.</span>
+        <nav aria-label="Footer">
+          <a href="./">Home</a>
+          <a href="guide.html">Guide</a>
+          <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="nav.js"></script>
+  </body>
+</html>

@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Threadline: folders and search for your AI chats</title>
+    <meta
+      name="description"
+      content="Folders, pins, tags and one search for your chats on ChatGPT, Claude, Gemini and 12 more AIs. Your chats stay in your browser. Free Chrome extension, every feature included during early access."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F1113" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="Threadline: every AI chat, one place" />
+    <meta property="og:description" content="Folders, pins and one search for your chats on 15 AIs. Nothing leaves your computer." />
+    <meta property="og:image" content="https://danishkhan56566.github.io/danish-extensions/threadline/img/og.png" />
+    <meta property="og:url" content="https://danishkhan56566.github.io/danish-extensions/threadline/" />
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="brand" href="./"><img src="img/icon.svg" alt="" width="30" height="30" />Threadline</a>
+      <nav aria-label="Main">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16" /><path d="M4 12h16" /><path d="M4 17h16" /></svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#how">How it works</a>
+          <a href="#features">Features</a>
+          <a href="#free">Free</a>
+          <a href="guide.html">Guide</a>
+        </div>
+        <a class="btn primary" href="https://chromewebstore.google.com/search/Threadline">Add to Chrome</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="wrap hero" aria-labelledby="hero-h">
+        <div>
+          <span class="eyebrow">Free Chrome extension for 15 AIs, early access</span>
+          <h1 id="hero-h">Every AI chat, <span class="accent">filed and findable.</span></h1>
+          <p class="lead">
+            Hundreds of chats across ChatGPT, Claude and Gemini, and no way to find the good one. Threadline adds
+            folders, pins, tags and one search across all of them, right inside the AI you are using.
+          </p>
+          <div class="cta">
+            <a class="btn primary lg" href="https://chromewebstore.google.com/search/Threadline">Add to Chrome, it's free</a>
+            <a class="btn lg" href="#how">See how it works</a>
+          </div>
+          <p class="note">Press <kbd>Alt</kbd> + <kbd>K</kbd> on any AI to search. No account, and your chats stay on your computer.</p>
+        </div>
+        <figure>
+          <div class="hero-visual">
+            <div class="shot">
+              <picture>
+                <source srcset="img/library-hero-dark.webp" media="(prefers-color-scheme: dark)" />
+                <img src="img/library-hero.webp" width="1600" height="756" fetchpriority="high" alt="The Threadline page: chats from eight AIs in one list, with folders, tags and when each was opened." />
+              </picture>
+            </div>
+            <div class="shot float">
+              <picture>
+                <source srcset="img/quick-el-dark.webp" media="(prefers-color-scheme: dark)" />
+                <img src="img/quick-el.webp" width="1200" height="606" alt="Quick search for webhook, finding chats on Claude, Gemini and ChatGPT by their titles and by the words inside them." />
+              </picture>
+            </div>
+          </div>
+          <figcaption>Every chat in one list, and Alt + K to search them from any AI.</figcaption>
+        </figure>
+      </section>
+
+      <div class="logos">
+        <div class="wrap">
+          <p>Works the same on all 15</p>
+          <ul>
+            <li><span class="l"><img src="img/logos/chatgpt.svg" alt="" /></span>ChatGPT</li>
+            <li><span class="l"><img src="img/logos/claude.svg" alt="" /></span>Claude</li>
+            <li><span class="l"><img src="img/logos/gemini.svg" alt="" /></span>Gemini</li>
+            <li><span class="l"><img src="img/logos/grok.svg" alt="" /></span>Grok</li>
+            <li><span class="l"><img src="img/logos/deepseek.svg" alt="" /></span>DeepSeek</li>
+            <li><span class="l"><img src="img/logos/perplexity.svg" alt="" /></span>Perplexity</li>
+            <li><span class="l"><img src="img/logos/copilot.svg" alt="" /></span>Microsoft Copilot</li>
+            <li><span class="l"><img src="img/logos/mistral.svg" alt="" /></span>Le Chat</li>
+            <li><span class="l"><img src="img/logos/meta-ai.svg" alt="" /></span>Meta AI</li>
+            <li><span class="l"><img src="img/logos/qwen.svg" alt="" /></span>Qwen</li>
+            <li><span class="l"><img src="img/logos/kimi.svg" alt="" /></span>Kimi</li>
+            <li><span class="l"><img src="img/logos/aistudio.svg" alt="" /></span>Google AI Studio</li>
+            <li><span class="l"><img src="img/logos/poe.svg" alt="" /></span>Poe</li>
+            <li><span class="l"><img src="img/logos/doubao.svg" alt="" /></span>Doubao</li>
+            <li><span class="l"><img src="img/logos/yuanbao.svg" alt="" /></span>Yuanbao</li>
+          </ul>
+        </div>
+      </div>
+
+      <section id="how" class="block" aria-labelledby="how-h">
+        <div class="wrap">
+          <span class="eyebrow">How it works</span>
+          <h2 id="how-h">Install it, then keep chatting.</h2>
+          <p class="sub">There is nothing to import and nothing to set up. Threadline picks up your chats as you use your AIs.</p>
+          <ol class="steps">
+            <li>
+              <h3>Open your AIs</h3>
+              <p>Threadline reads the chat list in each AI's sidebar. Within seconds, those chats are in one list.</p>
+            </li>
+            <li>
+              <h3>File as you go</h3>
+              <p>Open the Folders tab on the right edge, or press <kbd>Alt</kbd> + <kbd>J</kbd>. Pick a folder, pin it, add a tag.</p>
+            </li>
+            <li>
+              <h3>Find it later</h3>
+              <p>Press <kbd>Alt</kbd> + <kbd>K</kbd> on any AI and type. Enter opens the chat, even if it lives on a different AI.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="features" class="block alt" aria-labelledby="feat-h">
+        <div class="wrap">
+          <h2 id="feat-h" class="sr-only">Features</h2>
+
+          <div class="feature">
+            <div class="feature-text">
+              <span class="eyebrow">Right inside the AI</span>
+              <h3>Folders without leaving ChatGPT</h3>
+              <p>
+                A slim tab on the right edge of every AI opens your folders. The chat you are in sits at the top: choose a
+                folder, pin it, tag it. Or drag any chat from the site's own sidebar onto a folder.
+              </p>
+              <ul class="ticks">
+                <li>Folders with colours, and subfolders</li>
+                <li>Pins and #tags that work the same on every AI</li>
+                <li>Right-click a chat in any AI sidebar to move it</li>
+              </ul>
+            </div>
+            <div class="shot">
+              <picture>
+                <source srcset="img/drawer-dark.webp" media="(prefers-color-scheme: dark)" />
+                <img src="img/drawer.webp" width="1600" height="1000" loading="lazy" alt="The Threadline panel open on ChatGPT, showing this chat's folder and tags, pinned chats and the folder list." />
+              </picture>
+            </div>
+          </div>
+
+          <div class="feature flip">
+            <div class="feature-text">
+              <span class="eyebrow">One list</span>
+              <h3>Every chat from every AI, side by side</h3>
+              <p>The Threadline page shows ChatGPT, Claude, Gemini, Perplexity and the rest in one list, grouped by when you last opened them.</p>
+              <ul class="ticks">
+                <li>Filter by AI, folder or tag, and sort by last opened</li>
+                <li>Select many chats to move, tag or archive at once</li>
+                <li>Archive hides a chat here; nothing changes on the AI site</li>
+              </ul>
+            </div>
+            <div class="shot">
+              <picture>
+                <source srcset="img/library-list-dark.webp" media="(prefers-color-scheme: dark)" />
+                <img src="img/library-list.webp" width="1600" height="952" loading="lazy" alt="All chats in Threadline: chats from eight AIs grouped under Today and Yesterday, each with its AI logo, folder and when it was opened." />
+              </picture>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-text">
+              <span class="eyebrow">Search inside the chats</span>
+              <h3>Find the answer by what was said</h3>
+              <p>
+                Threadline keeps the text of each chat you open, on your computer only. Search a phrase from the middle of
+                a conversation and see the line it was in. Enter opens the chat at that spot.
+              </p>
+              <ul class="ticks">
+                <li>Search titles, tags, folders and the words inside chats</li>
+                <li>Works for every chat you open after installing it</li>
+                <li>Turn text keeping off, or clear it, in Settings</li>
+              </ul>
+            </div>
+            <div class="shot">
+              <picture>
+                <source srcset="img/library-search-dark.webp" media="(prefers-color-scheme: dark)" />
+                <img src="img/library-search.webp" width="1600" height="1000" loading="lazy" alt="Search for rate limit finds four chats, each showing the matching line from inside the chat." />
+              </picture>
+            </div>
+          </div>
+
+          <div class="feature flip">
+            <div class="feature-text">
+              <span class="eyebrow">Starred answers</span>
+              <h3>Keep the one reply worth keeping</h3>
+              <p>
+                A star sits beside every AI reply. Click it and that answer waits under Starred answers, with a link back to
+                the exact spot in the chat.
+              </p>
+            </div>
+            <div class="shot">
+              <picture>
+                <source srcset="img/starred-list-dark.webp" media="(prefers-color-scheme: dark)" />
+                <img src="img/starred-list.webp" width="1600" height="1074" loading="lazy" alt="Starred answers from Claude, ChatGPT and Gemini, each with buttons to open it at that spot in the chat or copy it." />
+              </picture>
+            </div>
+          </div>
+
+          <div class="grid3" style="margin-top: 40px">
+            <div class="card">
+              <div class="ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+              </div>
+              <h3>Search operators</h3>
+              <p>Narrow any search with <code>ai:claude</code>, <code>folder:"Client work"</code>, <code>tag:launch</code> or <code>is:pinned</code>.</p>
+            </div>
+            <div class="card">
+              <div class="ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M5 21h14" /></svg>
+              </div>
+              <h3>Backup and restore</h3>
+              <p>Download everything as one JSON file from Settings. Restore it on any computer, merged or as a clean copy.</p>
+            </div>
+            <div class="card">
+              <div class="ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-15.5 6.2" /><path d="M3 12A9 9 0 0 1 18.5 5.8" /><path d="M18 2v4h-4" /><path d="M6 22v-4h4" /></svg>
+              </div>
+              <h3>Sync across Chrome</h3>
+              <p>Folders, pins, tags and stars follow you to every Chrome you sign in to, through your own Chrome sync.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="free" class="block center" aria-labelledby="free-h">
+        <div class="wrap">
+          <span class="eyebrow">Early access</span>
+          <h2 id="free-h">Free, with every feature included.</h2>
+          <p class="sub">Threadline is free while it is in early access. There is no account, no card and no limit on folders, pins or starred answers.</p>
+          <div class="plans" style="max-width: 520px; margin-inline: auto; grid-template-columns: 1fr">
+            <div class="plan" aria-labelledby="plan-free">
+              <div class="plan-head">
+                <h3 id="plan-free">Everything</h3>
+                <span class="badge muted">EARLY ACCESS</span>
+              </div>
+              <ul class="ticks">
+                <li>All 15 AI sites</li>
+                <li>Unlimited folders, with subfolders</li>
+                <li>Unlimited pins, tags and starred answers</li>
+                <li><strong>Search inside every chat</strong>, not just titles</li>
+                <li>Change any number of chats at once</li>
+                <li>Sync across your Chrome browsers</li>
+                <li>Backup and restore</li>
+              </ul>
+              <a class="btn primary lg block" href="https://chromewebstore.google.com/search/Threadline">Add to Chrome</a>
+              <small>No account and no card needed.</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="privacy" class="block alt" aria-labelledby="priv-h">
+        <div class="wrap promise">
+          <div>
+            <span class="eyebrow">Privacy</span>
+            <h2 id="priv-h">Your chats stay on your computer.</h2>
+            <p class="sub" style="margin-bottom: 20px">
+              Threadline is built so there is nothing for us to see. It reads your chat list to organise it, and that is all
+              it does with it.
+            </p>
+            <a class="text-btn" href="privacy.html">Read the full privacy policy</a>
+          </div>
+          <dl>
+            <div>
+              <dt>No account, no analytics, no tracking</dt>
+              <dd>There is nothing to sign up for and nothing that reports what you do.</dd>
+            </div>
+            <div>
+              <dt>Chats are never sent anywhere</dt>
+              <dd>Titles, folders and the text kept for search live in your browser. Not on our server, and not with any AI.</dd>
+            </div>
+            <div>
+              <dt>Nothing changes on the AI sites</dt>
+              <dd>Folders and archive live in Threadline. Removing a chat here never deletes it on ChatGPT or Claude.</dd>
+            </div>
+            <div>
+              <dt>Off in incognito</dt>
+              <dd>Threadline does not run in incognito windows, so those chats are never kept.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="faq" class="block" aria-labelledby="faq-h">
+        <div class="wrap">
+          <div class="center">
+            <span class="eyebrow">FAQ</span>
+            <h2 id="faq-h">Questions</h2>
+            <p class="sub">Still unsure? The <a href="guide.html">user guide</a> walks through every part.</p>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Does Threadline send my chats anywhere?</summary>
+              <p>No. Chat titles, folders and the text kept for search stay in your browser. Threadline has no server of its own. If sync is on, Chrome's own sync carries your folders, pins, tags and stars between your browsers; chat text never leaves your computer.</p>
+            </details>
+            <details>
+              <summary>Does it change anything on ChatGPT or Claude?</summary>
+              <p>No. Folders, pins, tags and archive live in Threadline. Your chats on each AI stay exactly as they are.</p>
+            </details>
+            <details>
+              <summary>Which chats can it find?</summary>
+              <p>Every chat it has seen in an AI's sidebar, by title, tag and folder, and the words inside every chat you open after installing it.</p>
+            </details>
+            <details>
+              <summary>Why are some of my older chats missing?</summary>
+              <p>AI sites only list your recent chats in the sidebar. Scroll the sidebar down and Threadline picks up the rest as they appear.</p>
+            </details>
+            <details>
+              <summary>How does sync work?</summary>
+              <p>Sync uses Chrome's own sync, the same one that carries your bookmarks. Folders, pins, tags and starred answers travel; the text of chats never does.</p>
+            </details>
+            <details>
+              <summary>Is it really free?</summary>
+              <p>Yes. Every feature is free during early access, with no account and no card. Your folders, pins and stars live in your browser, and you can download a backup of them any time from Settings.</p>
+            </details>
+            <details>
+              <summary>Does it work in Edge, Brave or Arc?</summary>
+              <p>Threadline is made for Chrome. Browsers built on Chromium can install it from the Chrome Web Store too, but we test on Chrome.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <div class="wrap">
+        <div class="final">
+          <h2>Stop losing good answers.</h2>
+          <p>Every AI chat, filed and searchable, for free.</p>
+          <a class="btn primary lg" href="https://chromewebstore.google.com/search/Threadline">Add to Chrome</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <a class="brand" href="./"><img src="img/icon.svg" alt="" width="24" height="24" />Threadline</a>
+        <span>Folders and search for your AI chats.</span>
+        <nav aria-label="Footer">
+          <a href="guide.html">Guide</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="nav.js"></script>
+  </body>
+</html>

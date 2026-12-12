@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Threadline guide: how to file and find your AI chats</title>
+    <meta
+      name="description"
+      content="Step by step: install Threadline, file chats in folders, search every AI with Alt + K, star answers, use search operators, back up and sync across Chrome."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="brand" href="./"><img src="img/icon.svg" alt="" width="30" height="30" />Threadline</a>
+      <nav aria-label="Main">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16" /><path d="M4 12h16" /><path d="M4 17h16" /></svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="./#features">Features</a>
+          <a href="./#free">Free</a>
+          <a href="guide.html" aria-current="page">Guide</a>
+        </div>
+        <a class="btn primary" href="https://chromewebstore.google.com/search/Threadline">Add to Chrome</a>
+      </nav>
+    </header>
+
+    <main id="main" class="wrap doc-layout">
+      <nav class="toc" aria-label="On this page">
+        <p class="caps">On this page</p>
+        <ol>
+          <li><a href="#install">Install</a></li>
+          <li><a href="#pin">Pin it</a></li>
+          <li><a href="#first-visit">First visit to an AI</a></li>
+          <li><a href="#file">File a chat</a></li>
+          <li><a href="#shortcuts">Alt + K and Alt + J</a></li>
+          <li><a href="#stars">Starred answers</a></li>
+          <li><a href="#search">Search operators</a></li>
+          <li><a href="#backup">Backup and restore</a></li>
+          <li><a href="#pro">Sync</a></li>
+          <li><a href="#trouble">Troubleshooting</a></li>
+        </ol>
+      </nav>
+
+      <article class="prose">
+        <span class="eyebrow">User guide</span>
+        <h1>Getting the most out of Threadline</h1>
+        <p class="lead">Ten short sections, in the order you will meet them. Most people are set up in two minutes.</p>
+
+        <h2 id="install">1. Install</h2>
+        <ol class="howto">
+          <li>Open Threadline in the <a href="https://chromewebstore.google.com/search/Threadline">Chrome Web Store</a>.</li>
+          <li>Click <strong>Add to Chrome</strong>, then <strong>Add extension</strong>.</li>
+          <li>A welcome tab opens with buttons for ChatGPT, Claude and Gemini. There is no account to create.</li>
+        </ol>
+        <div class="callout"><p>Chrome asks to let Threadline read and change data on the 15 AI sites. That is how it reads each chat list and shows its panel there. It does not run on any other site.</p></div>
+
+        <h2 id="pin">2. Pin it to the toolbar</h2>
+        <ol class="howto">
+          <li>Click the puzzle piece icon at the top right of Chrome.</li>
+          <li>Click the pin next to Threadline. The teal icon now sits in your toolbar.</li>
+          <li>Click it any time to search your chats, file the chat in the current tab, or click Open Threadline for the full page.</li>
+        </ol>
+        <figure>
+          <div class="shot narrow">
+            <picture>
+              <source srcset="img/popup-dark.webp" media="(prefers-color-scheme: dark)" />
+              <img src="img/popup.webp" width="780" height="1200" loading="lazy" alt="The Threadline toolbar popup with a search box, the current chat's folder, and recent chats." />
+            </picture>
+          </div>
+          <figcaption>The toolbar popup. On an AI tab it also shows the chat you are in, ready to file.</figcaption>
+        </figure>
+
+        <h2 id="first-visit">3. Your first visit to an AI</h2>
+        <p>
+          Open any of the AIs you use, for example ChatGPT. Threadline reads the list of chats in the site's sidebar and adds
+          them to your library. You will see three new things on the page:
+        </p>
+        <ul>
+          <li>A slim <strong>Folders</strong> tab on the right edge of the window.</li>
+          <li>A <strong>star</strong> beside each AI reply.</li>
+          <li><kbd>Alt</kbd> + <kbd>K</kbd> now opens a search over every chat on every AI.</li>
+        </ul>
+        <p>AI sites only show recent chats in the sidebar. To bring in older ones, scroll the sidebar down once; Threadline adds them as they load.</p>
+
+        <h2 id="file">4. File a chat</h2>
+        <p>There are four ways, use whichever is closest:</p>
+        <ol class="howto">
+          <li><strong>The panel.</strong> Click the Folders tab (or press <kbd>Alt</kbd> + <kbd>J</kbd>). Under This chat, choose a folder, click the pin, or type a tag and press Enter.</li>
+          <li><strong>Drag.</strong> With the panel open, drag any chat from the AI's own sidebar onto a folder.</li>
+          <li><strong>Right-click.</strong> Right-click a chat link in an AI sidebar and choose Move to folder or Pin.</li>
+          <li><strong>The Threadline page.</strong> Open All chats from the panel or the popup. Tick several chats to move, tag or archive them together.</li>
+        </ol>
+        <p>To make a folder, choose New folder in the folder menu, or click the plus next to Folders. You can make as many folders as you like, and put a folder inside another one.</p>
+        <figure>
+          <div class="shot">
+            <picture>
+              <source srcset="img/drawer-dark.webp" media="(prefers-color-scheme: dark)" />
+              <img src="img/drawer.webp" width="1600" height="1000" loading="lazy" alt="The Threadline panel on ChatGPT with the current chat filed in Client work and tagged launch." />
+            </picture>
+          </div>
+          <figcaption>The panel on ChatGPT. This chat is pinned, in Client work, with the tag #launch.</figcaption>
+        </figure>
+
+        <h2 id="shortcuts">5. Alt + K and Alt + J</h2>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Keyboard shortcuts">
+          <table>
+            <thead>
+              <tr><th scope="col">Keys</th><th scope="col">What it does</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><kbd>Alt</kbd> + <kbd>K</kbd></td><td>Search every chat on every AI, from any AI site</td></tr>
+              <tr><td><kbd>Alt</kbd> + <kbd>J</kbd></td><td>Open or close the folders panel</td></tr>
+              <tr><td><kbd>/</kbd></td><td>Jump to the search box on the Threadline page</td></tr>
+              <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Move through results</td></tr>
+              <tr><td><kbd>Enter</kbd></td><td>Open the chat, at the match when there is one</td></tr>
+              <tr><td><kbd>Esc</kbd></td><td>Close the search or clear it</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>On a Mac, Alt is the Option key. To change either shortcut, open <code>chrome://extensions/shortcuts</code> and find Threadline.</p>
+
+        <h2 id="stars">6. Starred answers</h2>
+        <ol class="howto">
+          <li>Click the star beside any AI reply.</li>
+          <li>The reply is saved under <strong>Starred answers</strong> on the Threadline page.</li>
+          <li>Click <strong>Open in chat</strong> to jump back to that exact reply, or <strong>Copy</strong> to paste it somewhere else.</li>
+        </ol>
+        <p>There is no limit on starred answers. You can hide the stars in Settings, under On AI sites.</p>
+
+        <h2 id="search">7. Search operators</h2>
+        <p>Every search box in Threadline understands these.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Search operators">
+          <table>
+            <thead>
+              <tr><th scope="col">Type</th><th scope="col">Example</th><th scope="col">Finds</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Words</td><td><code>stripe refund</code></td><td>Chats with every word, in any order</td></tr>
+              <tr><td>A phrase</td><td><code>"rate limit"</code></td><td>Those words side by side</td></tr>
+              <tr><td>Leave out</td><td><code>-draft</code></td><td>Chats without that word</td></tr>
+              <tr><td>ai:</td><td><code>ai:claude</code></td><td>Chats on that AI. Part of the name works: <code>ai:gpt</code></td></tr>
+              <tr><td>folder:</td><td><code>folder:"Client work"</code></td><td>Chats in that folder and its subfolders</td></tr>
+              <tr><td>tag:</td><td><code>tag:launch</code></td><td>Chats with that tag</td></tr>
+              <tr><td>is:</td><td><code>is:pinned</code></td><td>Pinned chats; <code>is:starred</code> for chats with starred answers</td></tr>
+              <tr><td>is:archived</td><td><code>is:archived invoice</code></td><td>Searches archived chats, which are hidden otherwise</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Repeat an operator to match either one: <code>ai:claude ai:gemini</code>. Different operators and words must all match. Search covers titles, tags, folder names and the words inside every chat you have opened.</p>
+
+        <h2 id="backup">8. Backup and restore</h2>
+        <ol class="howto">
+          <li>On the Threadline page, open <strong>Settings</strong> and find Backup.</li>
+          <li>Click <strong>Download a backup</strong>. You get one JSON file with your folders, pins, tags and starred answers.</li>
+          <li>To restore, click <strong>Restore from a backup</strong> and choose the file.</li>
+          <li>Pick <strong>Merge</strong> to keep everything here and add what is in the file, or <strong>Replace</strong> to use only the file.</li>
+        </ol>
+        <div class="callout"><p>Removing the extension deletes everything it stored. Download a backup first if you plan to reinstall.</p></div>
+
+        <h2 id="pro">9. Sync</h2>
+        <ol class="howto">
+          <li>Sync is on by itself. To check it, open Settings and look under Sync.</li>
+          <li>Sign in to Chrome with the same Google account on each computer, and install Threadline there too.</li>
+          <li>Your folders, pins, tags and starred answers arrive within a minute or so.</li>
+        </ol>
+        <p>
+          Sync uses Chrome's own sync, so every Chrome signed in to the same Google account gets your folders, pins, tags and
+          starred answers. The text of your chats is never synced. Every feature, sync included, is free during early access.
+        </p>
+
+        <h2 id="trouble">10. Troubleshooting</h2>
+        <h3>I don't see the Folders tab on an AI site</h3>
+        <p>Reload the AI tab once after installing. If it is still missing, check Settings, On AI sites: Folders tab on the right edge should be on. You can always use <kbd>Alt</kbd> + <kbd>J</kbd>.</p>
+        <h3>Alt + K does nothing</h3>
+        <p>Another extension may already use that shortcut. Open <code>chrome://extensions/shortcuts</code> and set a new one for Search all your AI chats.</p>
+        <h3>Some chats are missing</h3>
+        <p>Threadline only knows chats it has seen in an AI's sidebar. Open that AI and scroll the sidebar to the bottom. Chats in incognito windows are never kept.</p>
+        <h3>Search doesn't find words inside a chat</h3>
+        <p>Searching chat text works for chats you have opened since installing Threadline. Check that Keep chat text for search is on in Settings.</p>
+        <h3>An AI site changed and something looks broken</h3>
+        <p>Fixes for AI sites that change their layout arrive as Threadline updates through the Chrome Web Store. If something stays broken, email us with the AI and what you expected to happen.</p>
+        <h3>Sync says it is full</h3>
+        <p>Chrome gives each extension a small amount of sync space. In Settings, switch sync to pins and folders only, which leaves starred answers on each computer.</p>
+
+        <div class="callout" style="margin-top: 40px">
+          <p>Still stuck? Email <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>. A person reads every message.</p>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <a class="brand" href="./"><img src="img/icon.svg" alt="" width="24" height="24" />Threadline</a>
+        <span>Folders and search for your AI chats.</span>
+        <nav aria-label="Footer">
+          <a href="./">Home</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="nav.js"></script>
+  </body>
+</html>
