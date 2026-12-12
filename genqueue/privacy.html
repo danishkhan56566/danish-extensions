@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genqueue privacy</title>
+<link rel="icon" href="mark.svg">
+<style>
+  @font-face{font-family:Inter;src:url(fonts/inter-latin.woff2) format('woff2');font-weight:100 900;font-display:swap}
+  :root{--page:#fafafa;--tx:#18181b;--tx3:#52525b;--teal:#0b7a63}
+  @media (prefers-color-scheme:dark){:root{--page:#0f1113;--tx:#f4f4f5;--tx3:#a1a1aa;--teal:#34c9a3}}
+  body{margin:0;background:var(--page);color:var(--tx);font:16px/1.65 Inter,-apple-system,'Segoe UI',Arial,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:48px 20px}
+  a{color:var(--teal)} p,li{color:var(--tx3)}
+</style>
+</head>
+<body>
+<main>
+<p><a href="index.html">← Genqueue</a></p>
+<h1>Privacy</h1>
+<p>Last updated: 12 December 2026</p>
+<p>Genqueue is a Chrome extension that runs your prompts on AI image and video sites and saves the results. It is free during early access. This page explains what it does with your data.</p>
+<h2>What stays on your computer</h2>
+<ul>
+  <li>Your prompts, imported files, settings, batch history, previews and the activity log are stored in Chrome on your computer (chrome.storage).</li>
+  <li>Generated images, videos and answers are saved to your Downloads folder.</li>
+  <li>Genqueue reads and types into the supported AI sites (grok.com, flow.google.com, labs.google, www.meta.ai, chatgpt.com) only to run your prompts and collect your results. It does not read other sites.</li>
+</ul>
+<h2>What goes to the AI sites</h2>
+<p>When you start a batch, Genqueue types your prompts (and attaches any images you chose for image modes) into the AI site you picked, in your own signed-in account, just as if you had done it by hand. That site handles them under its own privacy policy.</p>
+<h2>What reaches us</h2>
+<p>Nothing. During early access Genqueue has no accounts, no license checks and no server of its own, so it never sends your data to us. If you use "Copy report and email us" in the guide, the report is copied to your clipboard and only reaches us if you choose to send the email.</p>
+<p>If paid features are added later, this page will be updated before that version is released, and it will say exactly what is sent and why.</p>
+<h2>What we never do</h2>
+<ul>
+  <li>No analytics, tracking or ads.</li>
+  <li>No selling or sharing of data.</li>
+  <li>No access to your passwords for the AI sites.</li>
+</ul>
+<h2>Contact</h2>
+<p>Questions about privacy: <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a></p>
+</main>
+</body>
+</html>
