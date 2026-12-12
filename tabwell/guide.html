@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tabwell guide: set up your new tab</title>
+    <meta
+      name="description"
+      content="Step by step: install Tabwell, set your links, photos and clock, turn on widgets and the focus timer, sync, back up, and fix common problems."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="brand" href="./"><img src="img/icon.svg" alt="" width="30" height="30" />Tabwell</a>
+      <nav aria-label="Main">
+        <button
+          class="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Menu"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16" />
+            <path d="M4 12h16" />
+            <path d="M4 17h16" />
+          </svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="./#how">How it works</a>
+          <a href="./#features">Features</a>
+          <a href="./#early-access">Early access</a>
+          <a href="guide.html" aria-current="page">Guide</a>
+        </div>
+        <a class="btn primary" href="https://chromewebstore.google.com/search/Tabwell"
+          >Add to Chrome</a
+        >
+      </nav>
+    </header>
+
+    <main id="main" class="wrap doc-layout">
+      <nav class="toc" aria-label="On this page">
+        <p class="caps">On this page</p>
+        <ol>
+          <li><a href="#install">Install</a></li>
+          <li><a href="#first-run">First run</a></li>
+          <li><a href="#links">Quick links</a></li>
+          <li><a href="#photos">Photos and colours</a></li>
+          <li><a href="#clock">Clock</a></li>
+          <li><a href="#widgets">Widgets</a></li>
+          <li><a href="#focus">Focus timer</a></li>
+          <li><a href="#sync">Sync</a></li>
+          <li><a href="#backup">Backup and restore</a></li>
+          <li><a href="#other-extension">Another new tab extension</a></li>
+          <li><a href="#trouble">Troubleshooting</a></li>
+        </ol>
+      </nav>
+
+      <article class="prose">
+        <span class="eyebrow">User guide</span>
+        <h1>Getting the most out of Tabwell</h1>
+        <p class="lead">
+          Twelve short sections, in the order you will meet them. Most people are set up in under a
+          minute.
+        </p>
+
+        <h2 id="install">1. Install</h2>
+        <ol class="howto">
+          <li>
+            Open Tabwell in the
+            <a href="https://chromewebstore.google.com/search/Tabwell"
+              >Chrome Web Store</a
+            >.
+          </li>
+          <li>Click <strong>Add to Chrome</strong>, then <strong>Add extension</strong>.</li>
+          <li>
+            Chrome says the extension changes the page you see when you open a new tab. That is
+            Tabwell's only job.
+          </li>
+        </ol>
+        <div class="callout">
+          <p>
+            Tabwell never changes your search engine or your home page. The toolbar button only
+            opens a new tab.
+          </p>
+        </div>
+
+        <h2 id="first-run">2. First run</h2>
+        <p>
+          A welcome page opens once, right after you install. It asks two things, and both are
+          optional:
+        </p>
+        <ol class="howto">
+          <li>
+            <strong>What should the greeting call you?</strong> Your name, for "Good morning,
+            Danish".
+          </li>
+          <li>
+            <strong>City for the weather.</strong> Tabwell looks the city up as you leave the field
+            and shows the place it found, such as "Islamabad, Pakistan".
+          </li>
+          <li>
+            <strong>Background.</strong> Daily photo, Colour or Your photos. You add your own photos
+            later in Settings.
+          </li>
+        </ol>
+        <p>
+          Press <strong>Open my new tab</strong>, or <strong>Skip, use the defaults</strong>. Your
+          first new tab starts with eight links: ChatGPT, Claude, Gemini, Perplexity, Figma,
+          Behance, Gmail and Calendar.
+        </p>
+        <figure>
+          <div class="shot">
+            <picture>
+              <source srcset="img/welcome-dark.webp" media="(prefers-color-scheme: dark)" />
+              <img
+                src="img/welcome.webp"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                alt="The Tabwell welcome page: Every new tab, a calm place to start, with fields for a name and a city, three background choices and a live preview of the new tab."
+              />
+            </picture>
+          </div>
+          <figcaption>
+            The welcome page, with a live preview of your new tab on the right.
+          </figcaption>
+        </figure>
+
+        <h2 id="links">3. Quick links</h2>
+        <p>
+          Press <strong>Edit links</strong> at the top right of the page, or <kbd>Alt</kbd> +
+          <kbd>E</kbd>.
+        </p>
+        <ul>
+          <li>
+            Drag a tile to move it. With the keyboard, focus a tile, press <kbd>Space</kbd> to pick
+            it up, move it with the arrow keys and press <kbd>Space</kbd> again to drop it.
+          </li>
+          <li>
+            Press the small cross to remove a link. <strong>Undo</strong> appears for a few seconds
+            if you change your mind.
+          </li>
+          <li>
+            Press <strong>Add</strong> for the Add a link dialog: paste the address and Tabwell
+            fills in a name you can change.
+          </li>
+          <li>
+            Press <strong>Done</strong> or <kbd>Esc</kbd> when you are finished. Changes save as you
+            go.
+          </li>
+        </ul>
+        <p>
+          In Settings, Links you can also reorder the list, choose to open links in a new tab, and
+          import. <strong>Import bookmarks</strong>
+          asks Chrome for permission to read your bookmarks or most visited sites at that moment,
+          and only then.
+        </p>
+        <p>
+          Add as many links as you like, and sort them into groups such as Work and Design with Make
+          groups in the Links tab.
+        </p>
+        <figure>
+          <div class="shot">
+            <picture>
+              <source srcset="img/settings-links-dark.webp" media="(prefers-color-scheme: dark)" />
+              <img
+                src="img/settings-links.webp"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                alt="Settings on the Links tab: eight quick links with handles and remove buttons, Add link and Import bookmarks, Make groups, and Open links in a new tab."
+              />
+            </picture>
+          </div>
+          <figcaption>
+            The Links tab. Drag a handle to reorder, or press the bin to remove a link.
+          </figcaption>
+        </figure>
+
+        <h2 id="photos">4. Photos and colours</h2>
+        <p>
+          Open Settings with the gear at the top right (or <kbd>Alt</kbd> + <kbd>S</kbd>) and choose
+          the <strong>Photo</strong> tab.
+        </p>
+        <ul>
+          <li>
+            <strong>Daily photo</strong>: one of four landscapes by Unsplash photographers that ship
+            inside Tabwell, a new one each day, with the photographer named at the bottom left of
+            the page.
+          </li>
+          <li>
+            <strong>Colour</strong>: a calm colour or a gradient that works offline and loads
+            instantly.
+          </li>
+          <li>
+            <strong>Dim</strong> and <strong>Blur</strong> soften a busy photo so the clock and
+            links always read.
+          </li>
+          <li>
+            <strong>Upload</strong>: your own photos, JPG, PNG or WebP, up to 10 MB each. They stay
+            on this computer.
+          </li>
+          <li>
+            With your own photos, <strong>New photo</strong> sets how often the next one shows:
+            Every day, Every hour, Every new tab, or Keep this one.
+          </li>
+        </ul>
+        <figure>
+          <div class="shot">
+            <picture>
+              <source srcset="img/settings-photo-dark.webp" media="(prefers-color-scheme: dark)" />
+              <img
+                src="img/settings-photo.webp"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                alt="Settings on the Photo tab with Daily photo selected, the Dim and Blur sliders, and a note that the daily photo is one of four built into Tabwell."
+              />
+            </picture>
+          </div>
+        </figure>
+
+        <h2 id="clock">5. Clock</h2>
+        <p>
+          The <strong>Clock</strong> tab has six styles: Classic, Light, Bold, Stacked, Words and
+          Seconds. Below them:
+        </p>
+        <ul>
+          <li>
+            24-hour time, Show the date and Greeting switches, and the name the greeting uses.
+          </li>
+          <li>Font pairing and Accent colour.</li>
+          <li>
+            Layout: Everything, or Clock only, which leaves just the photo, the clock and the date.
+          </li>
+          <li>
+            Theme: Match my system, Light or Dark, for the settings sheet, dialogs and welcome page.
+          </li>
+        </ul>
+        <figure>
+          <div class="shot">
+            <picture>
+              <source srcset="img/settings-clock-dark.webp" media="(prefers-color-scheme: dark)" />
+              <img
+                src="img/settings-clock.webp"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                alt="Settings on the Clock tab: six clock style cards, switches for 24-hour time, the date and the greeting, a name field, and Font pairing, Accent colour and Layout."
+              />
+            </picture>
+          </div>
+        </figure>
+
+        <h2 id="widgets">6. Widgets</h2>
+        <p>Every helper is a switch in the <strong>Widgets</strong> tab.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Widgets">
+          <table>
+            <thead>
+              <tr>
+                <th>Widget</th>
+                <th>What it does</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Search box</td>
+                <td>
+                  Uses your Chrome search engine. Type an address to open it. <kbd>Shift</kbd> +
+                  <kbd>Enter</kbd> opens a new tab.
+                </td>
+              </tr>
+              <tr>
+                <td>Weather</td>
+                <td>
+                  A chip with the temperature for your city, from Open-Meteo, and a 5-day forecast
+                  card. Celsius or Fahrenheit.
+                </td>
+              </tr>
+              <tr>
+                <td>Countdown</td>
+                <td>"12 days to Product launch" at the top left. Add as many as you like.</td>
+              </tr>
+              <tr>
+                <td>Today list and note</td>
+                <td>
+                  Tasks for today and short notes, at the bottom left. Unfinished tasks carry over
+                  to the next day.
+                </td>
+              </tr>
+              <tr>
+                <td>Focus timer</td>
+                <td>25 minute rounds with a soft chime.</td>
+              </tr>
+              <tr>
+                <td>Daily quote</td>
+                <td>One short line a day at the bottom of the page.</td>
+              </tr>
+              <tr>
+                <td>Photo credit</td>
+                <td>
+                  Always on for Unsplash photos. It can be turned off for your own photos and
+                  colours.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="focus">7. Focus timer</h2>
+        <ol class="howto">
+          <li>
+            Turn on <strong>Focus timer</strong> in Settings, Widgets. A Focus chip appears at the
+            top of the page.
+          </li>
+          <li>
+            Press it to start. The links, search and credit hide, and a ring counts down 25 minutes.
+          </li>
+          <li>
+            After each round comes a 5 minute break, four rounds in all, with a soft chime at each
+            change.
+          </li>
+          <li>
+            <strong>Pause</strong> and <strong>End focus</strong> sit under the ring. The timer
+            keeps going if you open another tab.
+          </li>
+        </ol>
+        <p>
+          With reduced motion turned on in your system, the ring moves once a second without
+          animation.
+        </p>
+
+        <h2 id="sync">8. Sync</h2>
+        <p>
+          Turn on <strong>Sync across your Chrome browsers</strong> at the end of the Widgets tab.
+          Tabwell uses Chrome's own sync, so you need to be signed in to Chrome with sync on. Links,
+          groups, settings, countdowns, notes and tasks travel. Your own photos stay on each
+          computer.
+        </p>
+        <p>
+          Chrome sync holds about 100 KB for each extension. If your links and notes grow past that,
+          Tabwell says so and keeps them on this browser; use a backup to move them.
+        </p>
+
+        <h2 id="backup">9. Backup and restore</h2>
+        <ol class="howto">
+          <li>
+            Open Settings and press <strong>Backup and restore</strong> at the bottom of the sheet.
+          </li>
+          <li>
+            <strong>Download backup</strong> saves a file such as
+            <code>tabwell-backup-2026-11-03.json</code> with your links, settings, countdowns and
+            notes. Your own photos are not in the file.
+          </li>
+          <li>
+            On another computer, choose <strong>Restore from a file</strong>, then
+            <strong>Merge with what is here</strong> or <strong>Replace everything here</strong>,
+            and press <strong>Restore</strong>.
+          </li>
+        </ol>
+
+        <h2 id="other-extension">10. When another new tab extension takes over</h2>
+        <p>
+          Chrome lets only one extension own the new tab, and it keeps the newest one. If you see a
+          different page when you open a tab:
+        </p>
+        <ol class="howto">
+          <li>Open <code>chrome://extensions</code> in the address bar.</li>
+          <li>Find the other new tab extension and turn it off.</li>
+          <li>Open a new tab. Tabwell is back, with everything as you left it.</li>
+        </ol>
+        <p>
+          If Chrome asks "Change back to Google?" on a new tab, choose <strong>Keep it</strong> to
+          keep Tabwell.
+        </p>
+
+        <h2 id="trouble">11. Troubleshooting</h2>
+        <h3>The photo did not change</h3>
+        <p>
+          The daily photo changes once a day, at midnight, taking turns among the four built into
+          Tabwell. For more choice, pick Upload and add your own photos.
+        </p>
+        <h3>The weather chip is missing</h3>
+        <p>
+          Set a city in Settings, Widgets. If the weather service cannot be reached and nothing is
+          saved yet, the chip stays hidden rather than showing an error.
+        </p>
+        <h3>"We could not find that city"</h3>
+        <p>Try the city's name on its own, without the country, or a larger city nearby.</p>
+        <h3>"This photo is over 10 MB. Pick a smaller file."</h3>
+        <p>Own photos can be up to 10 MB each. Export a smaller JPG or WebP and try again.</p>
+        <h3>A link shows a letter instead of an icon</h3>
+        <p>
+          Chrome has no icon for that site yet. Visit the site once and the icon appears on your
+          next new tab.
+        </p>
+        <h3>Still stuck?</h3>
+        <p>Write to <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>.</p>
+      </article>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <a class="brand" href="./"
+          ><img src="img/icon.svg" alt="" width="24" height="24" />Tabwell</a
+        >
+        <span>A calm new tab for Chrome.</span>
+        <nav aria-label="Footer">
+          <a href="guide.html" aria-current="page">Guide</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="./#credits">Photo credits</a>
+          <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="nav.js"></script>
+  </body>
+</html>

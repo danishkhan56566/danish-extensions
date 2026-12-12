@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tabwell privacy policy</title>
+    <meta
+      name="description"
+      content="What Tabwell keeps on your computer, and the one weather service it talks to."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="brand" href="./"><img src="img/icon.svg" alt="" width="30" height="30" />Tabwell</a>
+      <nav aria-label="Main">
+        <button
+          class="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Menu"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16" />
+            <path d="M4 12h16" />
+            <path d="M4 17h16" />
+          </svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="./#how">How it works</a>
+          <a href="./#features">Features</a>
+          <a href="./#early-access">Early access</a>
+          <a href="guide.html">Guide</a>
+        </div>
+        <a class="btn primary" href="https://chromewebstore.google.com/search/Tabwell"
+          >Add to Chrome</a
+        >
+      </nav>
+    </header>
+
+    <main id="main" class="wrap doc-layout">
+      <nav class="toc" aria-label="On this page">
+        <p class="caps">On this page</p>
+        <ol>
+          <li><a href="#kept">What stays on your computer</a></li>
+          <li><a href="#leaves">What leaves your computer</a></li>
+          <li><a href="#sync">Sync</a></li>
+          <li><a href="#never">What we never do</a></li>
+          <li><a href="#permissions">Permissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+
+      <article class="prose">
+        <span class="eyebrow">Privacy policy</span>
+        <h1>Tabwell privacy policy</h1>
+        <p class="lead">
+          Tabwell is a new tab page. It has no account, no analytics and no ads. Here is exactly
+          what it keeps and the one service it talks to: Open-Meteo, for the weather.
+        </p>
+        <p class="meta">Last updated 12 December 2026</p>
+        <p>
+          Tabwell is free during early access. Every feature is on for everyone, there are no
+          payments and no license keys, and Tabwell does not contact any license server.
+        </p>
+
+        <h2 id="kept">What stays on your computer</h2>
+        <p>
+          Everything you set up is kept in your browser's own storage for the extension, and nowhere
+          else:
+        </p>
+        <ul>
+          <li>Your name for the greeting, your settings, quick links and groups.</li>
+          <li>Countdowns, today's tasks and notes.</li>
+          <li>The weather city you typed and the last weather reply, for 30 minutes.</li>
+          <li>
+            Your own photos, up to 10 MB each. They are never uploaded, synced or put in a backup
+            file.
+          </li>
+        </ul>
+        <p>
+          Site icons for your links come from Chrome's own icon cache on your computer. Looking them
+          up sends nothing anywhere.
+        </p>
+
+        <h2 id="leaves">What leaves your computer</h2>
+        <p>
+          Only these requests. None of them include your name, links, notes or browsing history.
+        </p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Requests Tabwell makes">
+          <table>
+            <thead>
+              <tr>
+                <th>Request</th>
+                <th>Goes to</th>
+                <th>What is sent</th>
+                <th>When</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>City lookup</td>
+                <td>Open-Meteo, <code>geocoding-api.open-meteo.com</code></td>
+                <td>The city name you typed and your browser's language.</td>
+                <td>When you set or change the weather city.</td>
+              </tr>
+              <tr>
+                <td>Weather</td>
+                <td>Open-Meteo, <code>api.open-meteo.com</code></td>
+                <td>The city's map position (latitude and longitude) and Celsius or Fahrenheit.</td>
+                <td>
+                  When a new tab opens and the last reply is over 30 minutes old. Only while a city
+                  is set.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Like any web server, Open-Meteo sees your IP address when it answers, and its own privacy
+          policy applies to its part. Tabwell has no server of its own. The four daily photos (by
+          Unsplash photographers, credited on the page) ship inside the extension, so nothing is
+          downloaded for them.
+        </p>
+        <p>
+          There is nothing to pay for during early access, so Tabwell never asks for a card, an
+          email address or a license key.
+        </p>
+
+        <h2 id="sync">Sync</h2>
+        <p>
+          Sync is off until you turn it on in Settings, Widgets. When you turn it on, Tabwell copies
+          your links, groups, settings, countdowns, notes, tasks into Chrome's own sync storage.
+          Chrome carries them to your other signed in browsers under your Google account, the same
+          way it carries bookmarks. We never see them. Your own photos do not sync.
+        </p>
+
+        <h2 id="never">What we never do</h2>
+        <ul>
+          <li>No analytics, tracking pixels or ads.</li>
+          <li>No reading of the pages you visit. Tabwell only runs on its own new tab page.</li>
+          <li>
+            No changing your search engine. The search box hands what you type to Chrome, which uses
+            the engine you chose.
+          </li>
+          <li>No remote code. Everything Tabwell runs ships inside the extension.</li>
+          <li>No selling or sharing of data. There is none on our side to sell.</li>
+        </ul>
+
+        <h2 id="permissions">Permissions</h2>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Permissions">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Why</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Storage</td>
+                <td>
+                  Save your settings, links and notes on this computer, and sync them if you turn
+                  sync on.
+                </td>
+              </tr>
+              <tr>
+                <td>Search</td>
+                <td>Send what you type in the search box to your own default search engine.</td>
+              </tr>
+              <tr>
+                <td>Favicon</td>
+                <td>Show each quick link's icon from Chrome's own icon cache.</td>
+              </tr>
+              <tr>
+                <td>Bookmarks (optional)</td>
+                <td>
+                  Asked for only when you choose Import bookmarks, to list them for you to pick
+                  from.
+                </td>
+              </tr>
+              <tr>
+                <td>Most visited sites (optional)</td>
+                <td>Asked for only when you import from your most visited sites.</td>
+              </tr>
+              <tr>
+                <td>Access to Open-Meteo (api.open-meteo.com and geocoding-api.open-meteo.com)</td>
+                <td>
+                  The city lookup and weather requests above. Tabwell has no access to any other
+                  site.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Removing Tabwell from Chrome deletes everything it kept on your computer.</p>
+
+        <h2 id="contact">Contact</h2>
+        <p>
+          Questions or requests: <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <a class="brand" href="./"
+          ><img src="img/icon.svg" alt="" width="24" height="24" />Tabwell</a
+        >
+        <span>A calm new tab for Chrome.</span>
+        <nav aria-label="Footer">
+          <a href="guide.html">Guide</a>
+          <a href="privacy.html" aria-current="page">Privacy</a>
+          <a href="./#credits">Photo credits</a>
+          <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="nav.js"></script>
+  </body>
+</html>

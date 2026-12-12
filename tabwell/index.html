@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tabwell: a calm new tab for Chrome</title>
+    <meta
+      name="description"
+      content="A big clock, your quick links and a new photo each day on every new tab. No feed, no ads, nothing tracking you. Free Chrome extension."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F1113" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="Tabwell: every new tab, a calm place to start" />
+    <meta
+      property="og:description"
+      content="A big clock, your quick links and a new photo each day. No feed, no ads, nothing tracking you."
+    />
+    <meta
+      property="og:image"
+      content="https://danishkhan56566.github.io/danish-extensions/tabwell/img/home.webp"
+    />
+    <meta
+      property="og:url"
+      content="https://danishkhan56566.github.io/danish-extensions/tabwell/"
+    />
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="brand" href="./"><img src="img/icon.svg" alt="" width="30" height="30" />Tabwell</a>
+      <nav aria-label="Main">
+        <button
+          class="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Menu"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16" />
+            <path d="M4 12h16" />
+            <path d="M4 17h16" />
+          </svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="./#how">How it works</a>
+          <a href="./#features">Features</a>
+          <a href="./#early-access">Early access</a>
+          <a href="guide.html">Guide</a>
+        </div>
+        <a class="btn primary" href="https://chromewebstore.google.com/search/Tabwell"
+          >Add to Chrome</a
+        >
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="wrap hero stacked" aria-labelledby="hero-h">
+        <span class="eyebrow">Free new tab extension for Chrome</span>
+        <h1 id="hero-h">Every new tab, <span class="accent">a calm place to start.</span></h1>
+        <p class="lead">
+          Your clock, the links you open most, and a photo you like. No feed, no ads, nothing
+          tracking you.
+        </p>
+        <div class="cta">
+          <a
+            class="btn primary lg"
+            href="https://chromewebstore.google.com/search/Tabwell"
+            >Add to Chrome, it's free</a
+          >
+          <a class="btn lg" href="#how">See how it works</a>
+        </div>
+        <p class="note">
+          Tabwell replaces Chrome's new tab page. It never changes your search engine.
+        </p>
+        <figure>
+          <div class="shot">
+            <img
+              src="img/home.webp"
+              width="1600"
+              height="1000"
+              fetchpriority="high"
+              alt="The Tabwell new tab: a lake photo, the time 9:41, Tuesday, 3 November, Good morning, Danish, a search box and eight quick links from ChatGPT to Calendar."
+            />
+          </div>
+          <figcaption>A real Tabwell new tab. Photo by Pietro De Grandi on Unsplash.</figcaption>
+        </figure>
+      </section>
+
+      <div class="logos">
+        <div class="wrap">
+          <p>Eight starter links, with their real icons</p>
+          <ul>
+            <li>
+              <span class="l"><img src="img/logos/chatgpt.svg" alt="" /></span>ChatGPT
+            </li>
+            <li>
+              <span class="l"><img src="img/logos/claude.svg" alt="" /></span>Claude
+            </li>
+            <li>
+              <span class="l"><img src="img/logos/gemini.svg" alt="" /></span>Gemini
+            </li>
+            <li>
+              <span class="l"><img src="img/logos/perplexity.svg" alt="" /></span>Perplexity
+            </li>
+            <li>
+              <span class="l"><img src="img/logos/figma.svg" alt="" /></span>Figma
+            </li>
+            <li>
+              <span class="l"><img src="img/logos/behance.svg" alt="" /></span>Behance
+            </li>
+            <li>
+              <span class="l"><img src="img/logos/gmail.svg" alt="" /></span>Gmail
+            </li>
+            <li>
+              <span class="l"><img src="img/logos/googlecalendar.svg" alt="" /></span>Calendar
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <section id="how" class="block" aria-labelledby="how-h">
+        <div class="wrap">
+          <span class="eyebrow">How it works</span>
+          <h2 id="how-h">Two quick choices and you are done.</h2>
+          <p class="sub">There is no account. Everything you set up is kept in your browser.</p>
+          <ol class="steps">
+            <li>
+              <h3>Add it to Chrome</h3>
+              <p>
+                A welcome page opens. Type the name for the greeting and a city for the weather, or
+                skip both.
+              </p>
+            </li>
+            <li>
+              <h3>Pick a background</h3>
+              <p>A new photo each day from the four built in, a colour, or your own photos.</p>
+            </li>
+            <li>
+              <h3>Open a new tab</h3>
+              <p>
+                The clock is there the moment the tab opens, with eight starter links you can change
+                in a click.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="features" class="block alt" aria-labelledby="feat-h">
+        <div class="wrap">
+          <h2 id="feat-h" class="sr-only">Features</h2>
+
+          <div class="feature">
+            <div class="feature-text">
+              <span class="eyebrow">Quick links</span>
+              <h3>The sites you open most, one click away</h3>
+              <p>
+                Press Edit links on the page to drag tiles into order, remove one or add a new one.
+                Known sites show their real logo; the rest use the icon Chrome already has.
+              </p>
+              <ul class="ticks">
+                <li>As many links as you like, in groups such as Work and Design</li>
+                <li>Import from your bookmarks or most visited sites</li>
+                <li>Removed one by mistake? Undo puts it back</li>
+              </ul>
+            </div>
+            <div class="shot">
+              <img
+                src="img/edit.webp"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                alt="Edit mode on a mountain photo: each quick link has a remove button, with an Add tile and the line Drag to reorder. Changes save as you go."
+              />
+            </div>
+          </div>
+
+          <div class="feature flip">
+            <div class="feature-text">
+              <span class="eyebrow">Background</span>
+              <h3>A new photo each day, credited</h3>
+              <p>
+                Four landscape photos by Unsplash photographers ship inside Tabwell, and a new one
+                shows each day, with the photographer named at the bottom left. Nothing is
+                downloaded.
+              </p>
+              <ul class="ticks">
+                <li>Or your own photos, kept on this computer</li>
+                <li>Dim and blur sliders so the clock always reads</li>
+                <li>Colours and gradients that work offline</li>
+              </ul>
+            </div>
+            <div class="shot">
+              <picture>
+                <source
+                  srcset="img/settings-photo-dark.webp"
+                  media="(prefers-color-scheme: dark)"
+                />
+                <img
+                  src="img/settings-photo.webp"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  alt="Settings open on the Photo tab: Daily photo, Colour and Upload, the Dim and Blur sliders, and a note that the daily photo is one of four built into Tabwell."
+                />
+              </picture>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-text">
+              <span class="eyebrow">Clock</span>
+              <h3>Six clock styles, all free</h3>
+              <p>
+                Classic, Light, Bold, Stacked, Words and Seconds, in 12 or 24 hour time. Turn the
+                date and the greeting on or off, and tell it your name.
+              </p>
+              <ul class="ticks">
+                <li>Font pairings and an accent colour</li>
+                <li>A Clock only layout, for the quietest tab</li>
+                <li>Settings follow your system's light or dark mode</li>
+              </ul>
+            </div>
+            <div class="shot">
+              <img
+                src="img/words.webp"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                alt="The Words clock style on a green valley photo, reading nine forty-one."
+              />
+            </div>
+          </div>
+
+          <div class="feature flip">
+            <div class="feature-text">
+              <span class="eyebrow">Helpers, all optional</span>
+              <h3>A little help, only if you want it</h3>
+              <p>
+                Turn on what you need in the Widgets tab. Everything else stays off, so the page
+                stays calm.
+              </p>
+              <ul class="ticks">
+                <li>Weather for your city: today and a 5-day forecast</li>
+                <li>Countdowns: "12 days to Product launch"</li>
+                <li>A today list and notes, and one short quote a day</li>
+                <li>A focus timer: 25 minute rounds with a soft chime</li>
+              </ul>
+            </div>
+            <div class="shot">
+              <img
+                src="img/helpers.webp"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                alt="The new tab with helpers on: weather and a 12 days to Product launch countdown at the top, a today list with a note at the bottom left, a 5-day forecast at the bottom right and a short quote."
+              />
+            </div>
+          </div>
+
+          <div class="grid3 grid3-gap">
+            <div class="card">
+              <div class="ico" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="m20 20-3.5-3.5" />
+                </svg>
+              </div>
+              <h3>Your own search engine</h3>
+              <p>
+                The search box sends what you type to the engine you already chose in Chrome. Type
+                an address and it opens it.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ico" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 3v12" />
+                  <path d="m7 10 5 5 5-5" />
+                  <path d="M5 21h14" />
+                </svg>
+              </div>
+              <h3>Backup and restore</h3>
+              <p>
+                Save your links, settings, countdowns and notes to one file. Restore it on any
+                computer, merged or replacing.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ico" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M13 2 4 14h7l-1 8 9-12h-7z" />
+                </svg>
+              </div>
+              <h3>There before you blink</h3>
+              <p>
+                The clock paints before anything else loads, and the photos ship inside Tabwell.
+                Offline still works.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="early-access" class="block center" aria-labelledby="early-h">
+        <div class="wrap">
+          <span class="eyebrow">Early access</span>
+          <h2 id="early-h">Every feature, free for everyone.</h2>
+          <p class="sub">
+            Tabwell is free during early access. Your own photos, groups, the focus timer, the 5-day
+            forecast and sync are all on, with no account and no card.
+          </p>
+          <div class="cta">
+            <a
+              class="btn primary lg"
+              href="https://chromewebstore.google.com/search/Tabwell"
+              >Add to Chrome, it's free</a
+            >
+          </div>
+          <p class="note">
+            Ideas or problems? Write to
+            <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>.
+          </p>
+        </div>
+      </section>
+      <section id="privacy" class="block alt" aria-labelledby="priv-h">
+        <div class="wrap promise">
+          <div>
+            <span class="eyebrow">Privacy</span>
+            <h2 id="priv-h">Nothing tracking you. Nothing to sign up for.</h2>
+            <p class="sub sub-gap">
+              Your links, notes and settings stay in your browser. Tabwell has no server of its own.
+              The only service it ever contacts is Open-Meteo, for the weather, and only if you set
+              a city.
+            </p>
+            <a class="text-btn" href="privacy.html">Read the full privacy policy</a>
+          </div>
+          <dl>
+            <div>
+              <dt>No account, no analytics, no ads</dt>
+              <dd>There is nothing that reports what you do, and nothing for sale.</dd>
+            </div>
+            <div>
+              <dt>The photos</dt>
+              <dd>The four daily photos ship inside Tabwell. Nothing is downloaded for them.</dd>
+            </div>
+            <div>
+              <dt>The weather request</dt>
+              <dd>
+                Sends the city you typed, then its map position, to Open-Meteo. Off if you never set
+                a city.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="faq" class="block" aria-labelledby="faq-h">
+        <div class="wrap">
+          <div class="center">
+            <span class="eyebrow">FAQ</span>
+            <h2 id="faq-h">Questions</h2>
+            <p class="sub">
+              Still unsure? The <a href="guide.html">user guide</a> walks through every part.
+            </p>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Does Tabwell change my search engine?</summary>
+              <p>
+                No. The search box hands what you type to Chrome, which uses the engine you already
+                chose. Tabwell never changes that setting.
+              </p>
+            </details>
+            <details>
+              <summary>I installed it and still see my old new tab. Why?</summary>
+              <p>
+                Chrome lets only one extension own the new tab, and the newest one wins. Open
+                <code>chrome://extensions</code> and turn the other one off.
+              </p>
+            </details>
+            <details>
+              <summary>Does it work offline?</summary>
+              <p>
+                Yes. The clock, links, notes and the daily photo never need the network. The four
+                photos ship inside Tabwell. Only the weather needs a connection.
+              </p>
+            </details>
+            <details>
+              <summary>Where are my own photos kept?</summary>
+              <p>
+                On your computer only, in the browser's own storage, up to 10 MB each. They are not
+                uploaded, not synced and not in backup files.
+              </p>
+            </details>
+            <details>
+              <summary>How does sync work?</summary>
+              <p>
+                Turn it on at the end of the Widgets tab. It uses Chrome's own sync, the same one
+                that carries your bookmarks. Links, groups, settings, countdowns and notes travel.
+                Your own photos stay on each computer.
+              </p>
+            </details>
+            <details>
+              <summary>Is it really free?</summary>
+              <p>
+                Yes. During early access every feature is free for everyone. There is no account, no
+                card and nothing to unlock.
+              </p>
+            </details>
+            <details>
+              <summary>Why does the toolbar button only open a new tab?</summary>
+              <p>
+                Tabwell does one thing, the new tab page. Chrome Web Store rules ask a new tab
+                extension to stay that simple, so all the settings live on the page itself.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="credits" class="block alt" aria-labelledby="cred-h">
+        <div class="wrap">
+          <span class="eyebrow">Photo credits</span>
+          <h2 id="cred-h">The four photos inside Tabwell</h2>
+          <p class="sub">
+            These ship with the extension for when you are offline. Every daily photo names its
+            photographer on the page.
+          </p>
+          <ul class="credits">
+            <li>
+              <img
+                src="img/photo-1501785888041-af3ef285b470.webp"
+                width="480"
+                height="320"
+                loading="lazy"
+                alt="A wooden boat on a turquoise mountain lake."
+              />
+              <p>
+                Photo by
+                <a
+                  href="https://unsplash.com/@peter_mc_greats?utm_source=tabwell&amp;utm_medium=referral"
+                  >Pietro De Grandi</a
+                >
+                on
+                <a href="https://unsplash.com/?utm_source=tabwell&amp;utm_medium=referral"
+                  >Unsplash</a
+                >
+              </p>
+            </li>
+            <li>
+              <img
+                src="img/photo-1506905925346-21bda4d32df4.webp"
+                width="480"
+                height="320"
+                loading="lazy"
+                alt="Snowy alpine peaks above clouds at sunset."
+              />
+              <p>
+                Photo by
+                <a
+                  href="https://unsplash.com/@samferrara?utm_source=tabwell&amp;utm_medium=referral"
+                  >Sam Ferrara</a
+                >
+                on
+                <a href="https://unsplash.com/?utm_source=tabwell&amp;utm_medium=referral"
+                  >Unsplash</a
+                >
+              </p>
+            </li>
+            <li>
+              <img
+                src="img/photo-1500530855697-b586d89ba3ee.webp"
+                width="480"
+                height="320"
+                loading="lazy"
+                alt="An empty road running through a red rock canyon."
+              />
+              <p>
+                Photo by
+                <a
+                  href="https://unsplash.com/@jakeblucker?utm_source=tabwell&amp;utm_medium=referral"
+                  >Jake Blucker</a
+                >
+                on
+                <a href="https://unsplash.com/?utm_source=tabwell&amp;utm_medium=referral"
+                  >Unsplash</a
+                >
+              </p>
+            </li>
+            <li>
+              <img
+                src="img/photo-1472214103451-9374bd1c798e.webp"
+                width="480"
+                height="320"
+                loading="lazy"
+                alt="A green valley with a spiral path and a lone tree."
+              />
+              <p>
+                Photo by
+                <a
+                  href="https://unsplash.com/@robertlukeman?utm_source=tabwell&amp;utm_medium=referral"
+                  >Robert Lukeman</a
+                >
+                on
+                <a href="https://unsplash.com/?utm_source=tabwell&amp;utm_medium=referral"
+                  >Unsplash</a
+                >
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="wrap">
+        <div class="final">
+          <h2>Make the next tab a calm one.</h2>
+          <p>A clock, your links and a photo you like, for free.</p>
+          <a
+            class="btn primary lg"
+            href="https://chromewebstore.google.com/search/Tabwell"
+            >Add to Chrome</a
+          >
+        </div>
+      </div>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <a class="brand" href="./"
+          ><img src="img/icon.svg" alt="" width="24" height="24" />Tabwell</a
+        >
+        <span>A calm new tab for Chrome.</span>
+        <nav aria-label="Footer">
+          <a href="guide.html">Guide</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="#credits">Photo credits</a>
+          <a href="mailto:danish56566@gmail.com">danish56566@gmail.com</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="nav.js"></script>
+  </body>
+</html>
